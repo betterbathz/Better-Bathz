@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Better Bathz | Walk-In Tubs South Carolina</title>
+
+<style>
+body { font-family: Arial, sans-serif; margin: 0; color: #333; }
+header {
+  background: linear-gradient(to right, #0a74da, #065bb5);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+.container { max-width: 1000px; margin: auto; padding: 40px 20px; }
+h1, h2 { margin-bottom: 15px; }
+.cta-btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: #ff6600;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+.phone {
+  font-size: 22px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.section-gray { background: #f7f7f7; }
+.features, .who, .benefits {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.testimonial {
+  background: white;
+  padding: 20px;
+  border-left: 5px solid #0a74da;
+  margin-bottom: 20px;
+}
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+button {
+  background: #0a74da;
+  color: white;
+  padding: 12px;
+  border: none;
+  width: 100%;
+}
+
+/* Sticky Call Button */
+.call-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #ff6600;
+  color: white;
+  padding: 15px 18px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Better Bathz</h1>
+  <p>Safe, Comfortable Walk-In Tubs for South Carolina Homes</p>
+  
+  <div class="phone">
+    📞 <a href="tel:18036083012" style="color:white;">803-608-3012</a>
+  </div>
+
+  <a href="#contact" class="cta-btn">Get Your Free Quote</a>
+</header>
+
+<div class="container">
+  <h2>Avoid Slips & Falls — Bathe Safely Again</h2>
+  <p>Better Bathz helps seniors, veterans, and individuals with limited mobility enjoy safe, stress-free bathing across South Carolina.</p>
+</div>
+
+<div class="container features">
+  <div>✔ Low Step-In Entry</div>
+  <div>✔ Slip-Resistant Flooring</div>
+  <div>✔ Built-In Seating</div>
+  <div>✔ Fast Drain Technology</div>
+</div>
+
+<div class="container section-gray">
+  <h2>Who We Help</h2>
+  <div class="who">
+    <div>Seniors Aging in Place</div>
+    <div>Veterans</div>
+    <div>Mobility Challenges</div>
+    <div>Injury Recovery</div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Why Choose Better Bathz?</h2>
+  <div class="benefits">
+    <div>✔ Local South Carolina Experts</div>
+    <div>✔ Fast Installation</div>
+    <div>✔ Affordable Options</div>
+    <div>✔ No Pressure Consultations</div>
+  </div>
+</div>
+
+<div class="container section-gray">
+  <h2>Proudly Serving Veterans 🇺🇸</h2>
+  <p>We’re honored to help those who served with safe and accessible bathing solutions.</p>
+</div>
+
+<div class="container">
+  <h2>What Our Customers Say</h2>
+
+  <div class="testimonial">
+    “I finally feel safe bathing again. Best decision I made.”
+  </div>
+
+  <div class="testimonial">
+    “Professional team and quick install. Highly recommend.”
+  </div>
+</div>
+
+<div class="container section-gray" id="contact">
+  <h2>Get Your Free Quote</h2>
+
+  <form>
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Phone Number" required>
+    <input type="email" placeholder="Email Address">
+    <textarea placeholder="Tell us about your needs"></textarea>
+    <button type="submit">Request Free Consultation</button>
+  </form>
+
+  <p style="text-align:center; margin-top:20px;">
+    Or call us directly: <strong>803-608-3012</strong>
+  </p>
+
+</div>
+
+<footer>
+  <p>Better Bathz © 2026 | Serving All of South Carolina</p>
+  <p>📞 803-608-3012</p>
+</footer>
+
+<!-- Floating Call Button -->
+<a href="tel:18036083012" class="call-btn">📞</a>
+
+</body>
+</html>
